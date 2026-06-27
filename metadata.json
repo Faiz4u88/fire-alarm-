@@ -1,0 +1,6 @@
+{
+  "name": "Zone 3 Fire Alarm Progress Tracker",
+  "description": "A professional construction project management application for monitoring the installation progress of fire alarm devices, stages, inspections, and Pre-QCDD readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
